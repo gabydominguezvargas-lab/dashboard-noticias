@@ -1,11 +1,423 @@
 {
-  "generated_at": "2026-12-18T13:58:28.364448Z",
-  "status": "ok",
-  "sources_ok": 13,
+  "generated_at": "2026-12-19T13:46:17.277438Z",
+  "status": "partial",
+  "sources_ok": 7,
   "sources_total": 13,
-  "new_articles": 317,
-  "errors": [],
+  "new_articles": 131,
+  "errors": [
+    "Google News / México: HTTPError: HTTP Error 503: Service Unavailable",
+    "El Economista vía Google News: HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News / EE. UU.: HTTPError: HTTP Error 503: Service Unavailable",
+    "Yahoo Finance vía Google News: HTTPError: HTTP Error 503: Service Unavailable",
+    "Reuters vía Google News: HTTPError: HTTP Error 503: Service Unavailable",
+    "Google News / Política: HTTPError: HTTP Error 503: Service Unavailable"
+  ],
   "articles": [
+    {
+      "id": "2edf701ef146a5c65fce7aea",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:31:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "0825808a03f12f7ca344f1aa",
+      "title": "The Trading Day Doesn’t End at the Closing Bell Anymore. What's That Mean for You?",
+      "url": "https://www.fool.com/investing/2026/12/19/trading-day-doesn-t-end-closing-bell-anymore-what-that-mean-for-you/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:20:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "d8949aed618262f1f7097f69",
+      "title": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
+      "url": "https://www.fool.com/investing/2026/12/19/3-dividend-stocks-to-buy-in-2027-and-hold-until-2032-or-later/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:20:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "506f9eb14ced2068f90875bf",
+      "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
+      "url": "https://www.fool.com/investing/2026/12/19/should-buy-bitcoin-while-under-usd50-000-answer-might-shock-you/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:20:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "c1927d782941e6acc0ea521f",
+      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+      "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:20:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "1b922560703a946b371165b2",
+      "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
+      "url": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749&.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:06:37Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "9714213bb95aa2a0fe858315",
+      "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:03:42Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "b751f34f889b4c48759998b1",
+      "title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
+      "url": "https://247wallst.com/investing/2026/12/19/nvidia-stock-a-cloud-firm-it-invested-in-just-landed-on-the-entity-list/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:03:39Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "72cae5b701b2f6490c8c3e0b",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "source": "CNBC / Politics",
+      "category": "Política",
+      "published_at": "2026-12-19T13:00:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "52b80c48ccb3a957f8d3a96c",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:00:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "2925ed204d313b07ccb1a6ff",
+      "title": "The average investor has forgotten how to invest",
+      "url": "https://finance.yahoo.com/markets/article/the-average-investor-has-forgotten-how-to-invest-130000554.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T13:00:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "7253a74ea23ebf4882928249",
+      "title": "I Just Bought More SCHD. Here's Where I Think It Will Be by 2035.",
+      "url": "https://www.fool.com/investing/2026/12/19/i-just-bought-more-schd-here-s-where-i-think-it-will-be-by-2035/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:51:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "2bf2c269f54deaaa1841104a",
+      "title": "Prediction: The S&P 500 Will Rise by 19.2% in 2027, According to 9 Wall Street Banks",
+      "url": "https://www.fool.com/investing/2026/12/19/prediction-sp-500-rise-19-percent-2027-according-wall-street-banks/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:51:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "c787b6d28dc240e8ced67be0",
+      "title": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+      "url": "https://www.fool.com/investing/2026/12/19/why-berkshire-still-doesn-t-own-nvidia-and-what-ceo-greg-abel-said-instead/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:50:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "777bb8a5af3f74473f41b957",
+      "title": "Breakfast News: Two Fools Duel Over AMD",
+      "url": "https://www.fool.com/investing/breakfast-news/2026/12/19/breakfast-news/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:50:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "8c87ebcdc02db8ec8ef741d3",
+      "title": "Why This AI Cloud Stock Is at the Top of My Watchlist for 2027 After Its 57% Crash",
+      "url": "https://www.fool.com/investing/2026/12/19/why-ai-cloud-stock-top-my-watchlist-2027-after-its-57-crash/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:32:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "34e93ec29217e5784f827d48",
+      "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+      "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:30:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "b5a52acf56a94dd99a779acc",
+      "title": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+      "url": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:30:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "34ac5e36011b5d6e4d22eb7c",
+      "title": "Is 2027 Really the Stock Market's Best Year of the Presidential Cycle? Here's What History Says.",
+      "url": "https://www.fool.com/investing/2026/12/19/is-2027-really-the-stock-markets-best-year-of-the-presidential-cycle-heres-what-history-says/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:20:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "4c4d242780ac1692d4561e08",
+      "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak",
+      "url": "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:17:51Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "74519fd9c1ea1916c4ecc5fd",
+      "title": "If Micron’s Margin Is “Not Going to Decline Below 70 Percent,” One Analyst’s Target Holds. Can Micron Prove It?",
+      "url": "https://www.tikr.com/blog/if-microns-margin-is-not-going-to-decline-below-70-percent-one-analysts-target-holds-can-micron-prove-it?ref=yahoofinance&tlnk=yf-261219-mfjh652x&.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:04:19Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "e8f6c86acfefc6329a1c3d95",
+      "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
+      "url": "https://247wallst.com/investing/2026/12/19/the-magnificent-7-are-set-to-trail-the-other-493-stocks-for-the-first-time-since-2022/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:01:27Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "1d58824453ccd992ed0b5673",
+      "title": "MarketBeat Week In Review - 12/14 - 12/18",
+      "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T12:00:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "40fdfbe74245df128b040685",
+      "title": "51% of Berkshire Hathaway's $304 Billion Portfolio Is in Just 3 Stocks",
+      "url": "https://www.fool.com/investing/2026/12/19/51-of-berkshire-hathaway-s-usd304-billion-portfolio-is-in-just-3-stocks/?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T11:56:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "7f8b419a4e1e41f3f60e9c64",
+      "title": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls",
+      "url": "https://finance.yahoo.com/markets/options/articles/michael-burry-finds-contrarian-value-114504174.html?.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T11:45:04Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "695ba1f8e2fc95e2ea064ef3",
+      "title": "The AI Build-Out Is “Nowhere Close to the End,” per Bloomberg Intelligence’s Mandeep Singh. Micron’s Problem Is Pace",
+      "url": "https://www.tikr.com/blog/the-ai-build-out-is-nowhere-close-to-the-end-per-bloomberg-intelligences-mandeep-singh-microns-problem-is-pace?ref=yahoofinance&tlnk=yf-261219-q688x4cj&.tsrc=rss",
+      "source": "Yahoo Finance / Acciones",
+      "category": "Mercados",
+      "published_at": "2026-12-19T11:40:13Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "da31ef68bb3d4d1e07b5d9d8",
+      "title": "Is Starbucks Stock a Buy Before 2027?",
+      "url": "https://www.fool.com/investing/2026/12/19/is-starbucks-stock-a-buy-before-2027/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T11:20:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "a0397d073eaab1ebd1d7e2ae",
+      "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T11:11:07Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "a903b632869b859b961d9919",
+      "title": "5 Wall Street Banks See the S&P 500 at 8,700+ in 2027 — and History Backs Them Up",
+      "url": "https://www.fool.com/investing/2026/12/19/5-wall-street-banks-see-the-s-and-p-500-at-8-700-in-2027-and-history-backs-them-up/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T10:20:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "71e688d8b0f3b044cb4dedee",
+      "title": "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
+      "url": "https://247wallst.com/investing/2026/12/19/charlie-munger-said-the-mungers-are-different-when-warren-buffett-chose-an-index-fund-for-his-wife-heres-which-rule-fits-a-71-year-old-husband-with-600000-in-one-stock/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T10:12:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "f083a1d1ad6cd8261c46959d",
+      "title": "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next.",
+      "url": "https://www.fool.com/investing/2026/12/19/the-stock-market-is-doing-something-only-witnessed-2-times-in-155-years-history-suggests-this-could-come-next/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T10:10:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "6d42eaf6e231e4fdabb439b7",
+      "title": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+      "url": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T09:37:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "ac2a1881fd3d24e550c76630",
+      "title": "The 2 Biggest Threats to President Donald Trump's Economy and the AI-Driven Bull Market in 2027 Are, Ironically, Trump and AI",
+      "url": "https://www.fool.com/investing/2026/12/19/2-biggest-threats-to-donald-trump-economy-and-ai-driven-bull-market-in-2027-are-trump-and-ai/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T09:24:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "68c2e07d93bf00549a760de6",
+      "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031",
+      "url": "https://www.fool.com/investing/2026/12/19/prediction-usd10-000-invested-in-apple-stock-today-will-be-worth-this-much-in-2031/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T08:20:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "488988a7f4635e89bac3dbee",
+      "title": "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+      "url": "https://www.fool.com/investing/2026/12/19/the-stock-market-has-done-something-twice-in-a-month-it-had-managed-that-in-only-9-earlier-stretches-of-the-past-99-years-history-says-what-usually-follows/?.tsrc=rss",
+      "source": "Yahoo Finance / Índices",
+      "category": "Mercados",
+      "published_at": "2026-12-19T05:23:01Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "14a28ccb8bc83f5d70ce18fb",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "source": "CNBC / Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-19T04:28:46Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "22ef52773b53a9485f3449b4",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-19T00:15:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "9e858efeda12dd2b426e9cc9",
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-18T23:12:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "3aaa7630a023d004d056622a",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "source": "CNBC / Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-18T22:43:03Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "8452ea08d8581fb9abcad46f",
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-18T22:01:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "9fce00fceb00a9a1bfdf1f23",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "source": "CNBC / Politics",
+      "category": "Política",
+      "published_at": "2026-12-18T21:47:27Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "36d75ad8fa1805ae3ad10532",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Mercados",
+      "published_at": "2026-12-18T21:47:00Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "a54a419eb1e5cfee1d9b4ca8",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC / Politics",
+      "category": "Política",
+      "published_at": "2026-12-18T21:38:05Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "fa59bd944155ae7900a24c25",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC / Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-18T19:54:20Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
+      "id": "6389f7bec13acef91909b5c0",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC / Finance",
+      "category": "Mercados",
+      "published_at": "2026-12-18T17:11:02Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
     {
       "id": "00607f7db5ae2907527d1afb",
       "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
@@ -1798,6 +2210,15 @@
       "collected_at": "2026-12-18T13:58:28.364448Z"
     },
     {
+      "id": "2b096d01980a42ee56241593",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "source": "CNBC / Politics",
+      "category": "Política",
+      "published_at": "2026-12-17T15:11:08Z",
+      "collected_at": "2026-12-19T13:46:17.277438Z"
+    },
+    {
       "id": "116ac23614982e1de179d134",
       "title": "Bill Ackman Calls Stocks “Stupid Cheap.” He’s Also Backing Uber at 42% Below Its High - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQi1HN1V0a0NpQ1VNTWh0X1RkOEFfbVJIcGpyeFJwcHVMYndCc05teWhWTDRqSUo1Q2JvcG4tNVI5ekYtTnNlY1NpOHVHbHluZHFiLWRJaDBneWgyXzhOT2Zwbi1DSFZyVTRVV1M2bkxBck1FdEp5YmFTYmlXSmJ5Y1RBX3BKTFpsdDdnS28zQUZuZi1oUWppdHEtR3Q?oc=5",
@@ -2290,420 +2711,6 @@
       "source": "Yahoo Finance / Índices",
       "category": "Mercados",
       "published_at": "2026-12-17T13:08:26Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "0c2cb65b026cfedc8b640d0e",
-      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-      "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T13:06:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "e01b32f28e4bf0f563b07a81",
-      "title": "Aptevo Therapeutics Announces 1-for-9 Reverse Stock Split",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/aptevo-therapeutics-announces-1-9-130500332.html?.tsrc=rss",
-      "source": "Yahoo Finance / Índices",
-      "category": "Mercados",
-      "published_at": "2026-12-17T13:05:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "600f6e5a67096a117e7a787b",
-      "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
-      "url": "https://247wallst.com/investing/2026/12/17/qualcomm-is-caught-between-patent-cash-and-a-smartphone-slump-buy-sell-or-hold-the-stock/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-17T13:04:09Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "4d1c59a365078b6f6e833526",
-      "title": "Amazon Picks STMicro to Supply Laser Chips for Its AI Data Centers",
-      "url": "https://247wallst.com/investing/2026/12/17/amazon-picks-stmicro-to-supply-laser-chips-for-its-ai-data-centers/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-17T13:03:45Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "39eda8ef28ff6247af213dba",
-      "title": "Prediction: $10,000 in MercadoLibre Stock Will Be Worth This Much in 2031",
-      "url": "https://www.fool.com/investing/2026/12/17/prediction-usd10-000-in-mercadolibre-stock-will-be-worth-this-much-in-2031/?.tsrc=rss",
-      "source": "Yahoo Finance / Acciones",
-      "category": "Mercados",
-      "published_at": "2026-12-17T13:02:01Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "b194f53aef6aa8507994eea7",
-      "title": "Banxico ante la persistencia inflacionaria - La Razón de México",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGV6S3Z2OXZVOElwa29KUUpOaGpZYVUyNHpYX21zLVZBaExGSzJRZmRDU0xqMXdmSG90Q014TUNLM3dMSE9pZzN2OThvVGVfdHBsc1BsZldfSXZQUl9PUkRTeHQ1dWlxR19hYWxBTUF1cHVTTUlfblhuTndqU1dQeXJPMnlXVjNxeVBwVWpmeljSAasBQVVfeXFMTUE1cGtPanNySm5SdWxqUTFGTFg2REtFY0tIcW9pTmlFdWRpdGxGb0NBMnlZOURQdkltaWN0WTZHVlY5YUlMeDJpQ0ljYm9ObENQTEYxc2hfZnlLSlZnQzR0RE5MNkFnUXFGUmJPT1phZS14N2h1d2kxTzFFaExYNmdiTHVaUV9KQ3ZacWNQMkdVTmRBZHJlRlFoam96LUNDaXR6ZUhnU0llVzhZ?oc=5",
-      "source": "La Razón de México",
-      "category": "México",
-      "published_at": "2026-12-17T13:00:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "99ecbd1e9b52668fdd509c65",
-      "title": "PIMCO analysts think we’ve passed ‘peak inflation’ – Treasury Inflation-Protected Securities - tipswatch.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb25oZzFVWm9IeU9xY3ZuQ0RqMHpJZ2h1Z3hpQmhaM1ZSeVVOeGt4bDJsZVZlOGJteTQ0am5GU2ZCTk84bFNPOEJBWjRTMmV5MDRMaE16NWMzWjFOVVhkZzJicUdtZzFzejBBZXlvTWlpcDMxUTBHZEtUdUZ3Q0g1Y2JzN1huTnRs?oc=5",
-      "source": "tipswatch.com",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T13:00:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "5e5f0831db9983874da213f4",
-      "title": "Sterling falls as Bank of England unexpectedly holds rates steady - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3RJcF84ZE5kX2Qxb0hXNmFSRzdDMUhtOFVySkdQeVNhQXRLTDFLX1JYVWE4SDdMN1dIZ0VPMDVZUGZoTmNmSE1qNVJNWDFfMnlBZ2VnMHhsemxKNnAyako2WDl5ZHQ1U1QtS193X3BublBVV2U4TjAzeFRMc2VHNW1Sc0Y2Y0Z1S3luTXNFVWZQd25sNXBJc0pIUG5JMEVCTENOVEdBeXdudldD?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:48:44Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "06893af94e23d98d2c4d17a5",
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "source": "CNBC / Politics",
-      "category": "Política",
-      "published_at": "2026-12-17T12:40:35Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "7f392ba5b17366a016f4ebde",
-      "title": "US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVlNaOHJDeDJGbXhXU3VwRFd1MV9BQVdvLWFnQXFsbkdIUlFwSGVhZzN0ZTFGQVJ2R2ctTjc5NlM2MXNmWmh3LVMzaUFwMDJvclQ0eG5RUnp3Ym93UXhreXluYjd4aDJQbWktTTNQSldxR3JBcnczRFBFMnNpTDI3S3hESzZwVWZfVUVKOExWaXNTTFEwNnF3aFVXOU9wdUJpS2VHUWRPWDMteWIxSlNNcUFqTVpoU3djTUVYSzhzZmprdzZvZ0hYa1UxQ3hBdU5LVXEyR0xrYy14Ujhrc1BYY2lfajNOR0ppd3JIaFB4cldSV0pjdGg2ddIB_gFBVV95cUxQVjJSMFFXNFNpNGp6SlhoMFBXQ2pMZ09DLXQwVTVNcy1NSWVSUUVRX2J6eWtMRnQxV1FfRHh6UEdnZE1FWmI0WWhCdXdwMWIxX0JYbl9kVHBERTZtUTk4bWQwTVMyRGo5cEg4eXk5UmFILWRUWE1xZVp3NHZia1VRcHktTVRERlNJalBQdG1GMDNPeVdjUl9aN01wLU11OWhrQXNuUnpUd3NlRGRXM1ZacXRKMkxzSXFXcG1XS3BueVpOMHdudTE2RjlVRUgwM2VKQlFQSDd0T1JWLWo0TG16MHc1cFRGX3FvaG1RdkVqNG8wNkd1LUY2LUJSUUJBdw?oc=5",
-      "source": "Hindustan Times",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T12:37:32Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "b3da38381eb437bd59685c8f",
-      "title": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3Y3NFVodUJ4Q2dLOExiN2J2d2lPcThEQ0M2MmxkeGtTUWh6dWF4NkgxNklpSmpYcV96MUNQWXRSQUZoNFFSTlRPOUNQdnhGSWF0RkRGWllOdW5DWm5fWkNsazdYbURMNDM2b0NMa2hTMVlqZGhuOE5YNUVqZmRDdDNObGpTVWowM014czRDSTRxblJWdjhHSTdMRmU0MFZaeUVUZDlvczg?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:32:27Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "bb58ded27ffdd3b275e95517",
-      "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:17:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "11dfbbbb3eff894cced6aa39",
-      "title": "Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaDRuTFc1cW9mc3JlbUJvYlJwbnZ6ZHNJNHpIQWJQdl9McEI2M3Z1Ujg5cDlOeVNtX1poa2NMbE9KOTVsb0VINmNuNF9lbDNwOTZkVWl5QjVKV01pMDdWdzFIMU9PSWVCZlZjMXlSS0dGS2twdTJ4UXAwcWRyUVpPcS1wbWRkVVJxcE9tcm9Sak5vUQ?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:16:09Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "92ee8c74b7ce1ab55153d226",
-      "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-      "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:15:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "0efa3bf5af90c6bd362f9ccb",
-      "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:11:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "d90205887ea82f6206093a03",
-      "title": "A controversial recession indicator is flashing - Axios",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xM0JRZkV0Yk5yNWFoV1Q0bGtJdjhWcjh0VTEwVnZhN3VGZzFtSXBUcVZHYVNRdjJLbVgzVEM2amZGN2FsdnJOTFpDWUJBRXJyZ3l5UGdBNnEtWW9LTU5nNTJNVi1KRWRLM28xSFhyV0w?oc=5",
-      "source": "Axios",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T12:10:28Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "4eff9eaf55fe1bfb61bee493",
-      "title": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:08:33Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "afc04fe1a2685ef20fcb6104",
-      "title": "Wells Fargo lists 8 chips stocks to buy for 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWRxblZOaXM4MmJrc1Q2cktkYUo2bDBQSWwxWWdVUGpzOGxBN0lEbUhjM3Ridi04YWJvMXpreUlvelRwQ3hrRVdZNWo1bjN3SFA4b2NhU3RDODJoaHRUaUE0M3d2YVFiUEkyRjZUenhrOUZsenYtX2tkVFFlVzhLNG9WSXlSVVhwdU54MUlGbW54OXZn?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:07:42Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "89b775aa89081a16112817e3",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
-      "source": "CNBC",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T12:02:31Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "aaa83862b01a4e1a686016c2",
-      "title": "Value Stocks & ETFs Top Growth in 2026: What Awaits in 2027? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTZxUFpiQVM5dHZ1VUp4UnBJWGprMG9zVnVvQ241bW1pSDZIWGRYS3BjQTV2c0lzdHFnNm9zWTlrS2JfN2RqYkNHc3RJeTFScktxT3ZvNHpFamZmbzVrZzlBNmV5UERmbWZtUFVJbl9STWNGVzBrTzFnRDNocC1aX3VEVG5iZTZKa21RTmhVQTY3Z1BXN0F0WA?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T12:00:00Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "8195ae733339adf7ce957cff",
-      "title": "COMMENTARY: Morning Bid: Europe tightens - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnFPZHU1LU9naVdQcGd0blpvcjFNaWdONW1XVEZHT1ZBb2tpODNrQVl6a2RIdlNrdTZwWWVCSXB3aUNPOHFYMmtVX3JrRE1keURrVFlIMUphMlNxYklLZWJyUXBVcWN5djhoU2lJTzRsaVlqS2VZT0RvTGtpS2VFYkZoX3BhaEFWWERpbFVBZzZjaWZUNWZn?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T11:50:44Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "51f0cd608df212792f62504a",
-      "title": "AI spending could keep growing and stocks could still get crushed, Goldman Sachs warns - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3VmcjBVZ1l0VkZKeHpnZHZHMzhJTVRQc2ZrQjltS3BJdHFCdjgyLTNyZk5vM3l4cmxJR1BleGVyM1huWFFxZ2xOQjZteUhPY0xrb3ZfVkdHVnZpM1NhSVQ2dmI1LVQwOEZnSDRFcGZnY3N6TmdZME50UU1mazlKY2tIQTRzX1NFc0ZwZW1SM2RFaEhDRHdPbXJXdy1YSmhZekVha081NUxsUmFWZkotSUtQSFNfODdUQkt4Wkwxa2I1c2dMVFR1OWxBcUdyVnpaUzNJQmtVYnhQUQ?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T11:43:16Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "8af7d3829d52ae3952aa68d6",
-      "title": "Gold's Latest Comeback Runs Into Major Fed Problem - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjZZbU5VYnV4SDNvYi1rd0tkMTBZSlJBTzlLdl9SQUg5d1hwUEFoU2Y4SmpDRkJuR1lfMi1oMVhidi1nbC1uM0xFSE9JN0RGQWREclVHcG9LTGo2Y2Q3cEhtdmVJdHlncEk5X2lXZVlRLTNlU3M0LWdIV09LcS1pMGxiQUViUGVjNGpKeHc0NE1aOTZOMW9OcUJ4YnBaVGEtVnpNYTdzWDBPRktTcEVJ?oc=5",
-      "source": "TradingView",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T11:35:36Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "62a51e44ea891ee874b6548f",
-      "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
-      "url": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T11:26:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "159fd548fa295abd666ed3bc",
-      "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
-      "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T11:26:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "b457329555ca88feed3e1709",
-      "title": "Gold gains as dollar weakens; Fed rate concerns linger - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-      "source": "Reuters",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T11:24:35Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "ca624009a42d76d64d2c6102",
-      "title": "Tech firms lift stock markets ahead of central bank calls - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNklRWU52WkFybWpYNVM3Vk1zQzF4WFNzRHppYTc3QzFWaWd1MlJVTWRoODhOak1kVVd1VmJPRkszUDRMZEhBbmR4SWtqUWZoNmROZXUwVkhHNXVKLUlwQlBJU1RmdGxkNFpfbHN6QXNvTDEzMmJPMHdJT00tNEI5UGR3amQzdFFhYW90cTZUakdLQnhsU1NpVw?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T11:06:02Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "5178dfcba675a53816c0b271",
-      "title": "Record $714 Billion Flows into U.S. Bond Funds! As the… - Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haURJb1J6b0pVdG5hbkN6ZW5LaGlTbDFlMWVGZXo1X2diclZXYzVvSGM5bE5QandCdmc5U1ZteXR1a2lrc1BRT0hyRUNQN0VWSGc?oc=5",
-      "source": "Longbridge",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T10:53:44Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "d2a21d1e6c00694f8ac40505",
-      "title": "Bill Ackman says stocks are 'stupid cheap' as he looks to call a market bottom - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVjNnQU93MUQ5N0dCbW5oejlROVV5Q3kwQTJNZDNCZmtBcGRuM3ZXeGJhR01VeERZN0p1Rl9Xa0RRaldncHFHclV3MVN3VDR1SEVHLTNVamcwZnNsY19CUUJmN2RrTnl0LWYyVE9vV21XUkcyN2pPOWw0TDNPeDBJLTRxT2JFWmY4NTFfb0NJYnNqMlM4QmZzbW9oejFYY003dlVsaDZLZVdFdk1uc0NxemJDeWZwa1hBaTZvRWo4T0JpRHMtNERJNnVacUZ0QQ?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T10:38:35Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "3f9d241190cd30a646095583",
-      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-      "source": "CNBC / Politics",
-      "category": "Política",
-      "published_at": "2026-12-17T10:30:01Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "ff6b3ef60233576c0fa67af1",
-      "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
-      "source": "WSJ",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T10:30:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "49f800880854254620915145",
-      "title": "Peso mexicano pierde terreno ante el avance del dólar - Expreso",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHY1WHZmR2FDb2x1SDN5dHZCOWZ0TTgwR0ZyYjliUVJHWWxNUW5yLWJmQ2t1RUVQaHJGb1ZTajhQUnFXeXRZdklQc014QkZGbHlrSW5oamxOeE0yRmxUNDNmN081dklGdG0xX0dKbHNCVXdjX25NQWJDNVl0M2o0RXc4b0NXWV92emZQemNBcnppU2ZoNThuSHo3d3RBNzZMa2NXNjVQWDJwMUdW0gGyAUFVX3lxTE9FejhSUnIzQ1BBZzZtOEFBUFF4MVZsZE9Tb1hFeWhuYzJWUnhzMmEyN3hLN1lrSTd0ZWI4Q2NOMnBvWXd0QVF4allSbE0weXFlSjBDVFNQSmFZWHFQbjdNUDlDcDdWd2Z1MGxrZVpiTmpURjhzV2NNNk5ieVN4R19qbHNxWkVBZTdjSWZuVm1SM1Y3RGFLeUZlOUZodnAwanNqZ0hrQk5VeDhaZWtFWEp0SFE?oc=5",
-      "source": "Expreso",
-      "category": "México",
-      "published_at": "2026-12-17T10:24:29Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "47d16c5f2955568c33cb9d3d",
-      "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE2MkJOQzVnd0M4U3o5aUplYktCYUctU0xFOHRSOWo2V1NpdTVuSzZUN1lXaEtFQmtZVVIwRlBzdVpOSnFhNlZ6Vk5IMDBiYzl6T1pJaWJ0SUU2RlMxb01XTlFxMTRjMXNNNHQ0UlFSc1pSaWVfdnIzNXRqM2tKRi01bEVNMFR1cEhjOTQtLTBtZkFpb2NRSmtR?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T10:23:39Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "5b88dbe5f5cc4bc4160c6d5e",
-      "title": "Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazZaOWNJQzYzVFg2M3U1b1p1RkRIRXV5WWVwY1luR1BxbDV2SlpPNUN0Ujl1Z1R5WFFkd2NFaUljYWV0NExXeUJSd3dFSUlybjhjUXR5Z0Q1c083eGtMQnpXQ3I1UGNYYkcwX3NubllNMW5fOXV2YXpSeFktUGhhWTBydWNIaUVHRmpaS042dC1fdEpNaUlacEliTmIxZy1VaWFz?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T10:22:50Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "73b6d2f0cca653c9b82862b1",
-      "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T10:15:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "ce803be224a92fec1c817dd8",
-      "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5",
-      "source": "Bloomberg.com",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T10:10:45Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "b384555ca7eb8c9944f3c3cc",
-      "title": "Banxico decide tasa de interés: qué espera el mercado y cómo llega el peso frente al dólar - Bloomberg Línea",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRUFyRTVfb1ZBUGJSbjNjS3JxQ3U4ZnlQZUlQZ0VmODZsVFR0T3gyQWFLT1BHbzh5Mmk4LS1fazZ0eVQ3a25pYU1YQlYzcDRmWFhHQW5OVTF4Zm56UjhzMDZpNC1oNkVZclhhODZqZ0pTUVkzQWVOdldBSkpLNHY1Ty0yV2wtaHFCZVM1TThsejlFQ3F3V3VRSWtsdzdhNnJZeThYa0ttS3U4TngtRFNWcUIySUo2VngtSEpBR2h1WkZDRHIzSjVFMUFTdFVTTjNIdFZIOHRmcGRKQdIB7gFBVV95cUxPSkFkbko0OHAxR1NjS0pfbkxXaXRzUzZFc3JkUldpS241SWZObE55cVBYUTNPZnVLXzhZUFZvdmhTZkhEWVRVZGNzc25hbmJRRVo1RDVFTFU5U01PNTZfdHJGdTc2QlM0dVdjc3dvNEtVS2FIZkRHMkQwbjl1WTZneUdPb3ctakZzdExXTXVtUzdHMEx4NzQ0UVVubnJMTkdtOUtlWDRPRTRJR0dJQTc2WDFwUURaRGZENjNwRl9NbllXRS1SZGotUHB6T1hxWTR1VS00dFNXUjlmNkFsaTdfX3BNZGs5bU9JZE9LcnpB?oc=5",
-      "source": "Bloomberg Línea",
-      "category": "México",
-      "published_at": "2026-12-17T10:00:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "a85394f54fa572c592ae937e",
-      "title": "Precio del dólar en México hoy, jueves 17 de diciembre de 2026: tipo de cambio USD a MXN, cuánto vale y cotización de Banxico - El Comercio Perú",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxON29weEtkaUh2YURBbXRWMWVVekxCUF9CdTh5UWtTakpzdGlENUdPVFkzSkdlTFlsX0wtRjRsbEd5NjJIRkpJb3dqTE5JQWdiOGlYNExCNmZNMlJhSXdRZUpkZWQ1VW1vMmM0bWlwUXVvOFBKVy0zVWx4RTRVdzRWdk85WThoV2taRU5tcHF1SmxsSmNKbWxPcF9aOEhtN3V2aWJVSEtSdTktV0hKcV9BM0lYank0UGVZbXZveWVrRlp3bVlMekNZcUN2cGJQOWJhNC1mY3FrRjhjTUJnUXZ0OUVkR3F2aVlaOWVvQ0had08tR3NHcW01YkwybFA4WTMtcndQX0Y2QTk5bmdEYy1UNk1TRQ?oc=5",
-      "source": "El Comercio Perú",
-      "category": "México",
-      "published_at": "2026-12-17T10:00:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "343951d06b172fb55a602866",
-      "title": "Todos los fiscales deberíamos ser defensores de derechos humanos - La Jornada",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SQXpkNkZ0UGtuWFNfSWtZckRQVGsybkNGbVl2MFpmWDBVNGNCSDdHQ2cwSUM3ejctTXBCVnViMlI5OWVLV3lYVmJzZWp4WkFxVWR4RVpHdVRhMEl0amxhYUY0eVRWQQ?oc=5",
-      "source": "La Jornada",
-      "category": "Política",
-      "published_at": "2026-12-17T10:00:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "ff7e0b1b5d3391b888c3fc3e",
-      "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQkVVbVo3ODgzYjhOd2JwcGRjaVJqTzVhU3ZKZkJYY3NJYVFYTmptYjZTdks4UUI5TWVsN1VQbm1OSGFRRlViRzYyUEhXTUhMNzluNXpISE54bHMyWmg0eDJuLW94MktrVHR6TmF1QdIBdEFVX3lxTE1OZFlZMVpNYTFkeFBBZExhZVo4MTlaMFlVcWRMSEdlOVFJMGdDS0JqdVZGTzdVNWJrUHJadTdKRVpiQm5ycXYzSzlmUHZQUE5uWEFOOUt1OGxYSGdkc0VfWGR3Zmc5eVRNb0xiTXduWTIzNklo?oc=5",
-      "source": "CNBC",
-      "category": "Estados Unidos",
-      "published_at": "2026-12-17T09:59:56Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "50f6d6d3da707b79ffc276a0",
-      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Mercados",
-      "published_at": "2026-12-17T09:51:00Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "46a68cb23a320c926a1232ae",
-      "title": "Renewed AI optimism boosts stocks; Micron to report - what’s moving markets - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGxuNFQ4MFFLUVRjTktLVEJYU0xYdUdKRmZmT2VTb241U3VrMzdlb1UxOThxakVTdDUyeXM2bnptTXVqUlRiQlJVam9QdzExdG15Yk9oWFFraDFTQ3BPUzNqUm1EMlZYQWJ5akFETFlQT3hCSV9sVEdaTUlqNTVzNEltUzh4dXJDbXZPUVV6Y3U5c193T3VIZExZb2k1TE0?oc=5",
-      "source": "Yahoo Finance",
-      "category": "Mercados",
-      "published_at": "2026-12-17T09:39:40Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "db53b2536216e1a30f34d6c9",
-      "title": "Emerging markets lose their shine as Fed tests two-year rally - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLThSTzBmNUJQSEV1SDhyRHU5VHR6MkR2ZEtLOXdMVHJybGJLX3ZxMm9mdzJCQ3lSeDRZMFl6S0RZSUdCOWFWVjNpbE9yaF9FTU9QMFp4VzZUcGxmRW94NV9MMDJJUlpmdng4UFhEV19ETUx2WTRNb3ZXcDJCRnFsR2pVbkszS2FJUF9sWHNYWU5JUU1NWjlFQmpRakxCNmhCZFAzakVYYS1KNVR5VW1rV2ZxSQ?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T09:33:03Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "4fc45db3dee15c8ed1cff2f0",
-      "title": "Kim Long, BYD open $130 million EV battery plant in Vietnam - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVExNOS1SS1VNLVhpWnluamExMTRQQ3J1S1BzOTV5SkI4OVBWdEJzSDlmR1ZWVXFCTkhwYmtLeG5KYnZrbGFiOFNLUW04MHBpYmNDSE1sak8zSUxFcWJfNDh3NThSMWd6R3J1MU96TWlkZjFTc25qeVVBTF9qeUZqZHA5cDdVV2JhajEtUkVtTEFvZ1hZb3BSUXI1YlI3am05a3RPMVMxbEJ4UTA?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T09:23:48Z",
-      "collected_at": "2026-12-18T13:58:28.364448Z"
-    },
-    {
-      "id": "9d9bbdea442c327fd62cf6f3",
-      "title": "La Cepal sube previsiones de crecimiento en México - El Universal",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVi1TQzU0dzdPMVp1R3phV1Axdk1QTkFjNnFlMVB0ekcyanR6dGRVMmNJUW8xQWZkNHQwaUV4RDhIbUt2SnhMMElrRHY1el95UkZMdXdIbllpSk5qb2s2dlRvU09IOE14YklvMVpROHViQ2hEYmhjbTlZR0g1MFhiUEZwNlNUbVcyVkRxd09ETFlNTVQ10gGoAUFVX3lxTE9IMGYwVjc0MkcybUNRUWZ0SWEzM1RObWFNVlVpZDZHQ2poN2xRSG5wU2pJbWVHdjZuYjJjbDVMdFVjWm5vNGxUbW5FLUFLQTVhdnExS2VQdnZnV1FES2ZrX2lfMW5La1VTZF9MMTRJa2ZsZjgtS2tCM0ZQN3RtZF90YWY2M0JBS193NHRueDZpZjVIVDFOeDhyUHp3cm90a2dWX2JoTl92Rw?oc=5",
-      "source": "El Universal",
-      "category": "México",
-      "published_at": "2026-12-17T09:10:49Z",
-      "collected_at": "2026-12-17T14:03:23.972452Z"
-    },
-    {
-      "id": "d8549179486b34e101a2586a",
-      "title": "Japan's yen intervention dilemma: When to act, and will it work? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc19tOGVVZTlkOEtpOW1CSjBramliNUdqV3k5UTRpTTkwbVUtQnBJNFc2XzJGa3VvMnJmOHRPVzlFSDhGSzNMbUdrQzg1MXVibmZiUXUwbHMtb2RuSEZwdEthcFExeHB1R0s5SFllOFN1NDlOUUwyOHh2YzR2SWszLTU0SGVjZEtqNkZzWmtmbGVic1lQeF9UOVBTdFJrS1E?oc=5",
-      "source": "Reuters",
-      "category": "Mercados",
-      "published_at": "2026-12-17T08:59:51Z",
       "collected_at": "2026-12-17T14:03:23.972452Z"
     }
   ]
